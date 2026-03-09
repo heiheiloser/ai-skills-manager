@@ -1,6 +1,6 @@
 {
   "name": "@xi_yue/ai-skills-manager",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AI Skills Manager - 跨 AI 工具的 skills 管理器，支持 Claude Code、Cursor、Cline 等",
   "main": "index.js",
   "bin": {
@@ -38,10 +38,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/ai-skills-manager.git"
+    "url": "https://github.com/heiheiloser/ai-skills-manager.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/ai-skills-manager/issues"
+    "url": "https://github.com/heiheiloser/ai-skills-manager/issues"
   },
-  "homepage": "https://github.com/yourusername/ai-skills-manager#readme"
+  "homepage": "https://github.com/heiheiloser/ai-skills-manager#readme"
 }

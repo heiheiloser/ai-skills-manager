@@ -294,6 +294,7 @@ ai-skills status
 ### 🛠️ 工具支持
 13. **skill-creator** - 创建或更新 skill 的指南
 14. **skill-quality-analyzer** - 评估 skill 包的质量
+15. **humanizer** - 移除 AI 生成文本的特征，使文本更自然、更有人情味
 
 ## 📖 完整文档
 
