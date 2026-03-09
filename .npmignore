@@ -1,0 +1,28 @@
+# 开发文件
+.git
+.gitignore
+.DS_Store
+*.log
+npm-debug.log*
+
+# 测试文件
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+.nyc_output/
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 文档源文件（保留编译后的）
+docs/PROJECT_OVERVIEW.md
+
+# 其他
+.env
+.env.*

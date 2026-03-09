@@ -1,0 +1,9 @@
+{
+  "target_skill_dir": "../some-skill",
+  "min_score": 80,
+  "must_pass_dims": [
+    "clarity",
+    "trigger_detection"
+  ],
+  "notes": "Use this payload for local smoke tests and CI contract checks."
+}
